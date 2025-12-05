@@ -74,7 +74,7 @@ header {
 
 /* --- 4. HERO SECTION --- */
 .hero {
-    padding: 6rem 0;
+    padding: 2rem 0;
     background-color: var(--color-secondary-dark); 
     text-align: center;
 }

@@ -1,5 +1,3 @@
-// src/pages/Home.jsx
-
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -16,8 +14,8 @@ const profileContent = {
     backend: ['Python', 'Django', 'Django REST Framework', 'MySQL', 'REST APIs'],
     tools: ['Git/GitHub', 'Heroku', 'AWS', 'CI/CD', 'Linux', 'Unit Testing'],
   },
-  imagePath: '/images/diawhiz.jpeg', 
-  cvPath: 'ariyo_gbemisola.pdf', 
+  imagePath: '/images/diawhiz.jpeg',
+  cvPath: 'ariyo_gbemisola.pdf',
 };
 
 const Home = () => {
